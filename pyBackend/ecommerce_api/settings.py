@@ -61,6 +61,8 @@ MIDDLEWARE = [
 # CORS Settings
 CORS_ALLOWED_ORIGINS = config('CORS_ALLOWED_ORIGINS', default='http://localhost:5173').split(',')
 CORS_ALLOW_CREDENTIALS = True
+# disable trailing slash requirement for API endpoints
+APPEND_SLASH = False
 
 ROOT_URLCONF = 'ecommerce_api.urls'
 
